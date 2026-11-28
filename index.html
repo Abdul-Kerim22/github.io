@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>КомпМастер — компьютерные услуги в Грозном</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+
+    body { background: #f4f6f8; color: #333; line-height: 1.6; }
+
+    header {
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    header h1 { font-size: 36px; margin-bottom: 10px; }
+
+    header p { font-size: 18px; opacity: 0.9; }
+
+    .btn {
+      display: inline-block;
+      margin-top: 20px;
+      background: #ffb703;
+      color: #222;
+      padding: 12px 30px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .btn:hover { background: #ffa500; }
+
+    section { max-width: 900px; margin: 40px auto; padding: 0 20px; }
+
+    h2 { text-align: center; color: #1e3c72; margin-bottom: 30px; }
+
+    .services {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #fff;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      transition: transform 0.2s;
+    }
+
+    .card:hover { transform: translateY(-5px); }
+
+    .card h3 { color: #2a5298; margin-bottom: 10px; }
+
+    .price { font-size: 20px; font-weight: bold; color: #e07b00; }
+
+    .about {
+      background: #fff;
+      border-radius: 12px;
+      padding: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      text-align: center;
+    }
+
+    footer {
+      background: #1e3c72;
+      color: #fff;
+      text-align: center;
+      padding: 25px 20px;
+      margin-top: 40px;
+    }
+
+    footer a { color: #ffb703; text-decoration: none; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>КомпМастер</h1>
+    <p>Ремонт и настройка компьютеров — быстро, надёжно, с гарантией</p>
+    <a class="btn" href="#contacts">Заказать услугу</a>
+  </header>
+
+  <section>
+    <h2>Наши услуги</h2>
+    <div class="services">
+      <div class="card" title="Диагностика и устранение неисправностей">
+        <h3>Ремонт компьютеров</h3>
+        <p>Диагностика, замена деталей, чистка от пыли, замена термопасты.</p>
+        <p class="price">от 500 ₽</p>
+      </div>
+      <div class="card" title="Установка операционных систем и программ">
+        <h3>Установка Windows и программ</h3>
+        <p>Установка системы, драйверов, антивируса и нужных программ.</p>
+        <p class="price">от 800 ₽</p>
+      </div>
+      <div class="card" title="Удаление вирусов и настройка защиты">
+        <h3>Удаление вирусов</h3>
+        <p>Полная очистка от вирусов и настройка защиты компьютера.</p>
+        <p class="price">от 600 ₽</p>
+      </div>
+      <div class="card" title="Настройка интернета и Wi-Fi">
+        <h3>Настройка интернета</h3>
+        <p>Подключение и настройка роутера, сети и Wi-Fi дома.</p>
+        <p class="price">от 700 ₽</p>
+      </div>
+      <div class="card" title="Помощь в подборе и сборке компьютера">
+        <h3>Сборка ПК</h3>
+        <p>Подберём детали под твой бюджет и соберём мощный компьютер.</p>
+        <p class="price">от 1500 ₽</p>
+      </div>
+      <div class="card" title="Восстановление удалённых файлов">
+        <h3>Восстановление данных</h3>
+        <p>Вернём удалённые фото, документы и файлы с жёсткого диска.</p>
+        <p class="price">от 1000 ₽</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="about">
+    <h2>Почему выбирают нас</h2>
+    <p>Работаем быстро — выезд в день обращения. Гарантия на все виды работ.<br>
+    Честные цены без скрытых доплат.</p>
+  </section>
+
+  <section id="contacts">
+    <h2>Контакты</h2>
+    <div class="about">
+      <p>Телефон: <b>+7 (918) 788 05 71</b><br>
+        WhatsApp: <b>+7 (918) 788 05 71</b><br>
+        Адрес: г. Грозный, ул. Примерная, д. 1<br>
+        Работаем: ежедневно с 9:00 до 20:00</p>
+
+      <a class="btn" href="https://wa.me/79187880571" title="Написать нам в WhatsApp">Написать</a>
+
+
+
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 КомпМастер — компьютерные услуги</p>
+  </footer>
+
+</body>
+</html>
